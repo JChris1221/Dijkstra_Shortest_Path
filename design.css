@@ -1,0 +1,215 @@
+.picture-container
+{
+	margin-left:-105px;
+	background-image:url(map2.png);
+	width:800px;
+	height: 500px;
+	display:inline-block;
+}
+.main-container
+{
+	overflow: hidden;
+	background:linear-gradient(#303030, #000000);
+	box-shadow: 5px 5px 5px rgba(0,0,0,.5);
+	border-radius: 10px;
+	margin:auto;
+	width:970px;
+}
+#zero
+{
+	margin-top:42px;
+	margin-left:145px;
+}
+#one 
+{
+	margin-top:40px;
+	margin-left:370px;
+}
+#two
+{
+	margin-left:44px;
+}
+#three
+{
+	margin-top:0px;
+	margin-left:252px;
+}
+#four
+{
+	margin-left:141px;
+}
+#five
+{
+	margin-left:34px;
+}
+
+.vertex
+{
+	border-radius: 50%;
+	border:solid;
+	background:#505050;
+	color:white;
+	font-size:16px;
+	height:87px;
+	width: 87px;
+	box-shadow: 5px 5px 5px rgba(0,0,0,.5);
+	cursor:pointer;
+	transition-duration: .3s;
+	border-color:black;
+	border-width:2px;
+}
+.vertex:hover:enabled
+{
+	background:#303030;
+}
+.distance
+{
+	font-size:20px;
+	color:white;
+}
+
+#a
+{
+	margin-left:220px;
+	display:inline-block;
+	width:30px;
+	max-width:30px;
+}
+#b
+{
+	margin-left:53px;
+	display:inline-block;
+	vertical-align: bottom;
+	width:30px;
+	max-width:30px;
+}
+#c
+{
+	margin-top:39px;
+	margin-left: 221px;
+	display: inline-block;
+	width:30px;
+	max-width:30px;
+}
+#d
+{
+	display: inline-block;
+	margin-left: 97px;
+	width:30px;
+	max-width:30px;
+}
+#e
+{
+	display: inline-block;
+	margin-left: 54px;
+	width:30px;
+	max-width:30px;
+}
+#f
+{
+	display: inline-block;
+	margin-left: 112px;
+	width:30px;
+	max-width:30px;
+}
+#g
+{
+	display: inline-block;
+	margin-left:66px;
+	display:inline-block;
+	vertical-align: bottom;
+	width:30px;
+	max-width:30px;
+}
+#h
+{
+	display: inline-block;
+	margin-left:340px;
+	display:inline-block;
+	width:30px;
+	max-width:30px;
+}
+.ui-container
+{
+	display:inline-block;
+	vertical-align: top;
+	width: 242px;
+	min-width:242px;
+	max-width:242px;
+	padding-top: 131px;
+	padding-right: 20px;
+}
+table
+{
+	color:white;
+}
+td
+{
+	font-size:18px;
+	overflow:hidden;
+}
+.feedback
+{
+	color:white;
+	display: block;
+	padding-left:22px;
+}
+.button-cont
+{
+	text-align: center;
+	padding-top:3px;
+}
+
+.ui-button
+{
+	border:none;
+	background: #505050;
+	padding:5px 10px;
+	cursor:pointer;
+	border-radius: 4px;
+	color:white;
+	font-size:14px;
+}
+
+.disabled-textbox
+{
+	border:none;
+	background: transparent;
+	color: white;
+	padding:6px;
+}
+.my-textbox
+{
+	border:solid;
+	border-width: 1px;
+	border-radius: 5px;
+	border-color:white;
+	background: #505050;
+	transition-duration:.5s;
+	padding:5px;
+	color:white;
+}
+
+.my-textbox:focus
+{
+	background: #202020;
+	outline:none;
+}
+.disabled
+{
+	cursor:default;
+}
+.start
+{
+	background: red;
+	cursor: default;
+}
+.finish
+{
+	background: green;
+	cursor: default;
+}
+button:focus
+{
+	outline:none;
+}

@@ -1,0 +1,151 @@
+<html>
+<head>
+<title>Test</title>
+</head>
+<body>
+<script>
+console.log(DijkstraShortestPath());
+function DijkstraShortestPath()
+{
+	//0 letter
+	//1 weight
+	//2 previous route
+	//3 is visited
+
+	//Array of the shortest path
+	var pathArrayRev;
+
+
+	//Path weights
+	var a = 1,
+		b = 5,
+		c = 2 ,
+		d = 1,
+		e = 3,
+		f = 4,
+		g = 10,
+		h = 12;
+
+	//matrix of distances between vertices
+	var distance_matrix =[
+		[0, a, b, c, null, null],
+		[a, 0, null, null, null, h],
+		[b, null, 0, d, e, g],
+		[c, null, d, 0, null, null],
+		[null, null, e, null, 0, f],
+		[null, h, g, null, f, 0]
+	];
+
+	/*
+		Table:
+		+----------------------+----------------+----------------+----------------+
+		| Vertex = array index | Weight         | Previous Route | Is Visited     |
+		+----------------------+----------------+----------------+----------------+
+	*/
+
+	var table = [
+					[null, null, false],
+					[null, null, false],
+					[null, null, false],
+					[null, null, false],
+					[null, null, false],
+					[null, null, false]
+	];
+
+	//replace testVertex with StartVertex after
+	var testVertex = 3;
+
+	var current = testVertex;
+	table[testVertex][0] = 0;
+	table[testVertex][1] = testVertex;
+
+	var counter =0;
+
+	//while there are vertices unvisited
+	while (IsUnvisited(table))
+	{
+		table[current][2] = true;
+		
+		//Scan the table
+		for(var x = 0; x<6; x++)
+		{
+			//if it is not the current vertex
+			if (x != testVertex)
+			{
+				//if adjacent
+				if(IsAdjacent(current, x))
+				{
+					//if visited
+					if (table[x][2] == false)
+					{
+						//get distance between two vertices
+						distance = distance_matrix[current][x] + table[current][0];
+						//console.log("Distance: " + distance);
+
+						//assign if null or lesser than the current value
+						if (table[x][0] == null || distance < table[x][0])
+						{
+							//update the table
+							table[x][0] = distance;
+							table[x][1] = current;
+						}
+					}
+				}
+			}
+		}
+
+		//get next vertex
+		current = GetNextVertex(table);
+	}
+
+	return table;
+}
+
+function IsAdjacent(current, next)
+{
+	//matrix of adjacent vertices
+	var adjacency_matrix = [
+		[0, 1, 1, 1, 0, 0],
+		[1, 0, 0, 0, 0, 1],
+		[1, 0, 0, 1, 1, 1],
+		[1, 0, 1, 0, 0, 0],
+		[0, 0, 1, 0, 0, 1],
+		[0, 1, 1, 0, 1, 0]
+	];
+
+	return adjacency_matrix[current][next];
+}
+
+function GetNextVertex(table)
+{
+	var nextVertex = null;
+	for (var x = 0; x<6; x++)
+	{
+		if (!table[x][2])
+		{
+			if (nextVertex == null)
+			{
+				//console.log(x);
+				nextVertex = x;
+			}
+			else if (table[nextVertex][0] > table[x][0] && table[x][0] != null)
+			{
+				nextVertex = x;
+			}
+		}
+	}
+	return nextVertex;
+}
+
+function IsUnvisited(table)
+{
+	for (var x = 0; x<6; x++)
+	{
+		if (table[x][2] == false)
+			return true;
+	}
+	return false;
+}
+</script>
+</body>
+</html>

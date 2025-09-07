@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Dijkstra's Algorithm</title>
+	<link rel="stylesheet" type="text/css" href="design.css?version=4">
+	<script type="text/javascript" src = 'dijkstra.js?version=11'></script>
+</head>
+<body>
+	<input type = 'hidden' id = 'start_input'>
+	<input type = 'hidden' id = 'end_input'>
+	<div class = 'main-container'>
+		
+		<div class = 'picture-container'>
+			<div class = 'top'>
+				<button id = "one" value = '1' class ='vertex'>A</button>
+			</div>
+			<div class = 'label-top'>
+				<span class = 'distance' id = 'a'>a</span>
+				<span class = 'distance' id = 'h'>h</span>
+			</div>
+			<div class = 'mid'>
+				<button id = "zero" value = '0' class ='vertex'>B</button>
+				<span class = 'distance' id = 'b'>b</span>
+				<button id = "two" value = '2' class ='vertex'>C</button>
+				<span class = 'distance' id = 'g'>g</span>
+				<button id = "five" value = '5' class ='vertex'>D</button>
+			</div>
+			<div class = 'label-bottom'>
+				<span class = 'distance' id = 'c'>c</span>
+				<span class = 'distance' id = 'd'>d</span>
+				<span class = 'distance' id = 'e'>e</span>
+				<span class = 'distance' id = 'f'>f</span>
+			</div>
+			<div class = 'bottom'>
+				<button id = "three" value = '3' class ='vertex'>E</button>
+				<button id = "four" value = '4' class ='vertex'>F</button>
+			</div>
+		</div>
+		<div class = 'ui-container'>
+			<span class = 'feedback' id = 'first_line'>&nbsp;</span>
+			<span class = 'feedback' id = 'second_line'>&nbsp;</span>
+			<table id = 'input_table'>
+				<tr>
+					<td>a:</td>
+					<td><input type="text" id = 'input_a' class = 'my-textbox'></td>
+				</tr>
+				<tr>
+					<td>b:</td>
+					<td><input type="text" id = 'input_b' class = 'my-textbox'></td>
+				</tr>
+				<tr>
+					<td>c:</td>
+					<td><input type="text" id = 'input_c' class = 'my-textbox'></td>
+				</tr>
+				<tr>
+					<td>d:</td>
+					<td><input type="text" id = 'input_d' class = 'my-textbox'></td>
+				</tr>
+				<tr>
+					<td>e:</td>
+					<td><input type="text" id = 'input_e' class = 'my-textbox'></td>
+					
+				</tr>
+				<tr>
+					<td>f:</td>
+					<td><input type="text" id = 'input_f' class = 'my-textbox'></td>
+					
+				</tr>
+				<tr>
+					<td>g:</td>
+					<td><input type="text" id = 'input_g' class = 'my-textbox'></td>
+					
+				</tr>
+				<tr>
+					<td>h:</td>
+					<td><input type="text" id = 'input_h' class = 'my-textbox'></td>
+					
+				</tr>
+				<tr>
+					<td colspan='2' class='button-cont'>
+						<button type="button" id = 'save_button' class = 'ui-button'>Save</button>
+						<button type="button" style = 'display:none;' class = 'ui-button' id = 'edit_button'>Edit Inputs</button>
+						<button type="button" style = 'display:none;' class = 'ui-button' id = 'calc_button'>Calculate</button>
+						<button type="button" style = 'display:none;' class = 'ui-button' id = 'new_button'>New</button>
+					</td>
+				</tr>
+			</table>
+		</div>
+	</div>
+</body>
+</html>
